@@ -32,7 +32,7 @@ nav a{font-weight:500;letter-spacing:-.02em;color:#e5e5e5}
 .status{color:#f3f2f1;display:flex;align-items:center;gap:12px}
 .status i{display:block;width:8px;height:8px;background:var(--red);border-radius:100%;box-shadow:0 0 11px #ff3925a8}
 h1{position:relative;width:min(44vw,770px);margin:clamp(22px,1.8vw,33px) 0 clamp(20px,1.65vw,32px) -0.5vw;line-height:1}
-.type{width:100%;height:auto;aspect-ratio:4.38;fill:currentColor}
+.type{width:100%;height:auto;aspect-ratio:3.85;fill:currentColor}
 .star{position:absolute;right:-7%;top:-1%;width:6.4%;height:auto;aspect-ratio:1;color:var(--red);transform:rotate(11deg)}
 .intro p{font-size:clamp(18px,1.45vw,26px);line-height:1.4;letter-spacing:-.025em;max-width:25.7em;color:#e2e1df;text-wrap:pretty}
 .actions{gap:28px;margin-top:clamp(26px,2.4vw,47px)}
@@ -263,7 +263,7 @@ canvas{display:block;width:100%;aspect-ratio:16/9;cursor:pointer;background:#080
 .hero[data-scene="1"] .look:nth-child(2){width:53%;mask-image:linear-gradient(90deg,transparent 0%,black 24%);object-position:50% 49%}
 .hero[data-scene="1"] .looks:after{background:none}
 .hero[data-scene="1"] .star,.hero[data-scene="1"] .type{display:none}
-.hero[data-scene="1"] h1:before{content:'Yungbouy';display:block;font:italic min(11.25vw,197px)/.93 Georgia,'Times New Roman',serif;letter-spacing:-.08em}
+.hero[data-scene="1"] h1:before{content:'Yungboy';display:block;font:italic min(11.25vw,197px)/.93 Georgia,'Times New Roman',serif;letter-spacing:-.08em}
 .hero[data-scene="1"] h1{margin-top:1vw;margin-bottom:2.55vw}
 .hero[data-scene="1"] .pager span{color:#291407}
 .hero[data-scene="1"] .pager span b{color:#291407}
@@ -271,7 +271,7 @@ canvas{display:block;width:100%;aspect-ratio:16/9;cursor:pointer;background:#080
 .hero[data-scene="1"] .pager button{color:white}
 .hero[data-scene="2"]{background:#072d5d;--red:#2371d9}
 .hero[data-scene="2"] .star,.hero[data-scene="2"] .type{display:none}
-.hero[data-scene="2"] h1:before{content:'YUNGBOUY';display:block;font:600 min(8.15vw,143px)/1.22 Arial,sans-serif;letter-spacing:-.075em}
+.hero[data-scene="2"] h1:before{content:'YUNGBOY';display:block;font:600 min(8.15vw,143px)/1.22 Arial,sans-serif;letter-spacing:-.075em}
 .hero[data-scene="2"] .looks:after{background:linear-gradient(0deg,#081d37a8,transparent 30%)}
 .hero[data-scene="2"] .status i{background:white;box-shadow:none}
 .hero[data-scene="2"] .look:last-child{width:55%;object-position:center 55%}
@@ -392,3 +392,114 @@ canvas{display:block;width:100%;aspect-ratio:16/9;cursor:pointer;background:#080
 }
 
 
+/* Portfolio images and responsive controls */
+.shortcuts,.brandLink{display:none}
+#more{display:block;width:100%;margin-top:22px;border:1px solid #ffffff42;min-height:48px;border-radius:32px;font-size:15px;font-weight:600}
+.art.ryvok>img{height:161%;top:auto;bottom:0;object-fit:cover;object-position:center bottom}
+.stage .ryvok{aspect-ratio:1.07;max-width:min(100%,60dvh)}
+.stage .ryvok img{height:134%;top:auto;bottom:0}
+.project .art.avatar,.art.avatar{background:#ffdfca}
+.avatar .bloom{top:19cqw;transform:rotate(-12deg) scale(1.05);box-shadow:0 0 0 11cqw #b39af8}
+.avatar .plogo,.avatar small{display:none}
+.story .primary,.nextCase,.copy,.textLink,.variants button{min-height:44px}
+#rates summary strong{overflow-wrap:anywhere}
+#rates summary b{font-variant-numeric:tabular-nums}
+.hero[data-scene="2"] h1:before{font-size:min(9vw,158px)}
+@media(min-width:1161px) and (max-width:1340px){.filters button{padding-inline:13px}}
+@media(max-width:1100px){#work .heading{flex-direction:column;align-items:flex-start}}
+@media(max-width:760px){
+ html{scroll-padding-top:calc(78px + env(safe-area-inset-top))}
+ header{position:sticky;top:0;padding-top:env(safe-area-inset-top);background:#0b0b0cf7;backdrop-filter:blur(16px)}
+ header .bar{height:60px;gap:12px}
+ .shortcuts{display:flex;align-items:center;gap:clamp(12px,4vw,25px);margin-left:auto;font-size:14px;font-weight:600}
+ .brandLink{display:block}
+ .shortcuts a,.bar .logo{display:flex;align-items:center;min-height:44px}
+ header .bar .tg{font-size:0;gap:0;min-height:44px;min-width:44px;padding:0;border:0;margin:0 0 0 3px}
+ header .tg svg{width:21px;height:21px}
+ #burger{margin:0 -8px 0 -7px;width:44px}
+ #menu{max-height:calc(100dvh - 64px - env(safe-area-inset-top));overflow:auto;padding-block:6px 16px}
+ #menu a+a{border-top:1px solid var(--line)}
+ .hero .pager button,.hero .pager .swap{height:44px;background:#090909ab}
+ .hero .pager button:not(.swap){width:44px}
+ .hero .pager .swap{font-size:13px;padding:0 14px}
+ .filters button{min-height:44px;font-size:14px}
+ .primary{min-height:50px}
+ .scope .primary,.contact .primary,.story .primary{width:100%;min-height:50px}
+ .inside{padding-bottom:max(22px,env(safe-area-inset-bottom))}
+ dialog{width:100%;max-width:100%;max-height:96dvh;margin:auto 0 0;border-radius:22px 22px 0 0;border-bottom:0}
+ .viewer,.cinema{width:100%}
+ .viewer .inside,.brief .inside{display:flow-root;padding:0}
+ .viewer .inside{padding-bottom:env(safe-area-inset-bottom)}
+ .brief #screen{padding:27px 5vw max(24px,env(safe-area-inset-bottom))}
+ dialog .close,.viewer .close,.brief .close{width:44px;height:44px;position:sticky;float:right;top:8px;margin:8px 10px -52px 0;background:#111e;color:#fff}
+ .brief #screen>.eyebrow{padding-right:40px}
+ .option{min-height:58px;font-size:16px;flex-wrap:wrap;gap:2px 12px}
+ .option small{font-size:14px}
+ dialog .actions{gap:8px}
+ dialog .actions .primary{flex:1}
+ .gallery{padding:58px 4.5vw 16px;gap:14px}
+ .stage .art,.stage .ryvok{max-width:min(100%,54dvh)}
+ .story{padding:22px 5vw}
+ .variants{gap:6px}
+ .variants button{font-size:14px;padding-inline:14px;min-height:44px}
+ .nextCase{margin-top:9px;justify-content:center;width:100%}
+ .cinema #modalTitle{padding:23px 16px}
+ .cinema .controls{padding-bottom:max(14px,env(safe-area-inset-bottom))}
+ .controls button{min-width:44px;height:44px}
+ .copy{margin:0}
+ .qa summary{min-height:64px}
+ footer{padding-bottom:env(safe-area-inset-bottom)}
+}
+@media(max-width:620px){
+ .hero .pager{top:12px;gap:6px}
+ .heroInner{padding-top:clamp(182px,54vw,295px)}
+ .intro{padding-bottom:26px}
+ .hero .intro p{font-size:clamp(16px,4.35vw,19px);max-width:26em;line-height:1.4;color:#efefee}
+ .intro h1,.hero[data-scene] .intro h1{width:92%;margin:16px 0 14px -1vw}
+ .intro .actions{gap:16px;margin-top:20px;justify-content:space-between}
+ .intro .primary{flex:1;max-width:64%;padding-inline:10px;font-size:15px}
+ .reelBtn{min-height:48px;padding-right:2px;font-size:14px}
+ .reelBtn span{height:38px;width:38px}
+ .hero[data-scene="2"] h1:before{font-size:17.2vw}
+ .hero[data-scene="1"] h1:before{font-size:23vw}
+ .hero[data-scene] .intro h1:before{line-height:1}
+ .hero .status{font-size:11px}
+ .hero .looks:after{background:linear-gradient(180deg,transparent 25vw,#09090978 51vw,#090909ed 75vw,#090909 93vw)}
+ #work{padding-top:26px}
+ .heading{gap:16px;margin-bottom:18px}
+ .filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+ .filters button{font-size:14px;padding-inline:2px;border-color:#ffffff40;color:#e3e3e5}
+ .grid{row-gap:24px}
+ .caption{margin-top:10px}
+ .caption>span{text-align:right}
+ #rates summary{padding:16px 0;grid-template-columns:minmax(0,1fr) 44px;grid-template-areas:'title toggle' 'price toggle';gap:5px 10px;align-items:center}
+ #rates summary span{display:none}
+ #rates summary b{color:#d7d7db;font-size:16px;letter-spacing:-.01em}
+ #rates summary strong{font-size:20px}
+ summary:after{width:42px;height:42px}
+ .note{font-size:14px}
+ .scope{gap:15px}
+ .stepsGrid small{font-size:12px}
+ .contact h2{font-size:clamp(32px,9vw,42px)}
+}
+@media(max-width:370px){
+ header .bar{gap:6px}
+ .shortcuts{font-size:13px;gap:12px}
+ .bar .logo svg{width:48px}
+ .intro .actions{gap:9px}
+ .intro .primary{font-size:14px}
+ .reelBtn span{width:34px;height:34px}
+ .filters button,.variants button{font-size:13px}
+ .variants button{padding-inline:9px}
+ .intro .reelBtn small{display:none}
+ .bar .tg{padding-inline:10px}
+ .option{font-size:15px}
+ .option small{font-size:13px}
+}
+
+
+.filters button,.variants button{text-align:center}.hero[data-scene="1"] h1:before{content:"YUNGBOY";font-size:min(9vw,162px)}@media(max-width:620px){.hero[data-scene="1"] h1:before{font-size:17vw}}
+details[open] summary:after{content:"×";transform:none}
+@media(min-width:621px){.hero .intro{min-width:min(48vw,845px)}}
+@media(max-width:760px){#burger{margin-right:0}header .bar{width:93%;padding-left:1.5%}}
+@media(max-width:620px){.hero .status{font-size:11px}}
